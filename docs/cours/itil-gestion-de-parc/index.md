@@ -9,12 +9,15 @@ tags:
 
 2 semaines.
 
+!!! tip "Où j'en suis"
+    Modules 1 à 4 terminés (sur 9), prochaine étape : **Module 5**.
+
 ## Modules du cours
 
-!!! info "Modules pas encore connus"
-    Quand le cours démarre : copie `MODELE-COURS.md` dans ce dossier pour chaque module,
-    ajoute-le dans le tableau ci-dessous et dans le `nav:` de `mkdocs.yml`.
-
-| Module | |
+| Module | Avancement |
 |---|---|
-| *à venir* | |
+| [Module 1 – Présentation d'ITIL et historique](m01-presentation-itil.md) | <span class="statut termine">Terminé</span> |
+| [Module 2 – La gestion des services](m02-gestion-services.md) | <span class="statut termine">Terminé</span> |
+| [Module 3 – Les publications centrales : stratégie et conception des services](m03-strategie-conception.md) | <span class="statut termine">Terminé</span> |
+| [Module 4 – La transition des services](m04-transition-services.md) | <span class="statut termine">Terminé</span> |
+| Modules 5 à 9 | <span class="statut a-venir">À venir</span> |
