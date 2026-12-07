@@ -8,3 +8,5 @@ Une fiche d'une page par cours, imprimable en PDF (bouton *Imprimer* ou ++ctrl+p
 | [Base des réseaux](base-des-reseaux.md) | [:material-printer: Fiche](base-des-reseaux.md) |
 | [Systèmes clients Microsoft](systemes-clients-microsoft.md) | [:material-printer: Fiche](systemes-clients-microsoft.md) |
 | [Utilisation d'une distribution GNU/Linux](utilisation-linux.md) | [:material-printer: Fiche](utilisation-linux.md) |
+| [Administration d'une distribution GNU/Linux](administration-linux.md) | [:material-printer: Fiche](administration-linux.md) |
+| [Mise en situation professionnelle : systèmes clients](msp-systemes-clients.md) | [:material-printer: Fiche](msp-systemes-clients.md) |

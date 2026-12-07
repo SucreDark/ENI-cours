@@ -10,13 +10,13 @@ hide:
   <div class="barre-fenetre"><i></i><i></i><i></i><span>user@eni: ~/formation-eni</span></div>
   <div class="ligne"><span class="p">user@eni:~$</span> cd ~/formation-eni && cat BIENVENUE.txt</div>
   <span class="typed" data-text="Mes cours ENI">Mes cours ENI</span>
-  <div class="ligne sortie">18 cours au programme : 5 terminés · 0 en cours · 13 à venir · exercices corrigés en fin de page</div>
+  <div class="ligne sortie">18 cours au programme : 6 terminés · 1 en cours · 11 à venir · exercices corrigés en fin de page</div>
   <div class="ligne"><span class="p">user@eni:~$</span> <span class="sortie">stage le 05/04/2027 · évaluations finales le 14/06/2027</span></div>
 </div>
 
-!!! tip "Prochain cours : Mise en situation professionnelle : systèmes clients"
-    30/11 → 04/12/2026 · Administration d'une distribution GNU/Linux **terminé** ✅ (12 modules)
-    [:octicons-arrow-right-24: Ouvrir le cours](cours/msp-systemes-clients/index.md)
+!!! tip "Cette semaine : Sensibilisation ITIL et Gestion de parc"
+    07/12 → 18/12/2026 · MSP systèmes clients **terminée** ✅ (7 parties)
+    [:octicons-arrow-right-24: Ouvrir le cours](cours/itil-gestion-de-parc/index.md)
 
 ## Ma progression
 
@@ -64,13 +64,13 @@ hide:
 
 -   :material-briefcase:{ .lg style="color:#5e35b1" } **Mise en situation professionnelle : systèmes clients**
 
-    <span class="statut a-venir">À venir</span> · 30/11 → 04/12/2026
+    <span class="statut termine">Terminé</span> · 30/11 → 04/12/2026
 
     [:octicons-arrow-right-24: Ouvrir](cours/msp-systemes-clients/index.md)
 
 -   :material-clipboard-list:{ .lg style="color:#00838f" } **Sensibilisation ITIL et Gestion de parc**
 
-    <span class="statut a-venir">À venir</span> · 07/12 → 18/12/2026
+    <span class="statut en-cours">En cours</span> · 07/12 → 18/12/2026
 
     [:octicons-arrow-right-24: Ouvrir](cours/itil-gestion-de-parc/index.md)
 
@@ -151,8 +151,8 @@ hide:
 | Semaines 3 et 4 | [Systèmes clients Microsoft](cours/systemes-clients-microsoft/index.md) | <span class="statut termine">Terminé</span> |
 | 09/11 → 13/11/2026 | [Utilisation d'une distribution GNU/Linux](cours/utilisation-linux/index.md) | <span class="statut termine">Terminé</span> |
 | 16/11 → 27/11/2026 | [Administration d'une distribution GNU/Linux](cours/administration-linux/index.md) | <span class="statut termine">Terminé</span> |
-| 30/11 → 04/12/2026 | [Mise en situation professionnelle : systèmes clients](cours/msp-systemes-clients/index.md) | <span class="statut a-venir">À venir</span> |
-| 07/12 → 18/12/2026 | [Sensibilisation ITIL et Gestion de parc](cours/itil-gestion-de-parc/index.md) | <span class="statut a-venir">À venir</span> |
+| 30/11 → 04/12/2026 | [Mise en situation professionnelle : systèmes clients](cours/msp-systemes-clients/index.md) | <span class="statut termine">Terminé</span> |
+| 07/12 → 18/12/2026 | [Sensibilisation ITIL et Gestion de parc](cours/itil-gestion-de-parc/index.md) | <span class="statut en-cours">En cours</span> |
 | 21/12/2026 → 08/01/2027 | [Les infrastructures réseaux](cours/infrastructures-reseaux/index.md) | <span class="statut a-venir">À venir</span> |
 | 11/01 → 22/01/2027 | [Services réseau en environnement Microsoft](cours/services-reseau-microsoft/index.md) | <span class="statut a-venir">À venir</span> |
 | 25/01 → 29/01/2027 | [Mise en situation professionnelle : services réseau](cours/msp-services-reseau/index.md) | <span class="statut a-venir">À venir</span> |

@@ -27,3 +27,5 @@ Windows 10 : installation, stockage, utilisateurs, NTFS, réseau, partages, main
 | [Module 11 – Plus loin avec PowerShell](m11-powershell.md) | |
 | [Module 12 – Introduction à la capture et au déploiement](m12-capture-deploiement.md) | |
 | [Module 13 – Les stratégies de groupe locales](m13-strategies-groupe-locales.md) | |
+| [Révision – Fiche commandes Windows](revision-commandes-windows.md) | Fiche |
+| [TP révision – Windows en ligne de commande](tp-revision-windows.md) | TP |

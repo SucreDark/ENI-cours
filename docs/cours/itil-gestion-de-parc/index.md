@@ -1,11 +1,11 @@
 ---
 tags:
-  - À venir
+  - En cours
 ---
 
 # Sensibilisation ITIL et Gestion de parc
 
-<span class="statut a-venir">À venir</span> · :material-calendar: 07/12 → 18/12/2026
+<span class="statut en-cours">En cours</span> · :material-calendar: 07/12 → 18/12/2026
 
 2 semaines.
 
