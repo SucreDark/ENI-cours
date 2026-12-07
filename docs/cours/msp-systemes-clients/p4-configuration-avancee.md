@@ -108,6 +108,62 @@ TCP    0.0.0.0:3389    0.0.0.0:0    LISTENING
 
 Test : le binôme lance `mstsc` → `10.107.200.89`.
 
+## Captures de mon dossier
+
+??? example "Voir les captures (13)"
+
+    **GRUB à 2 s**
+
+    ![GRUB à 2 s](captures/img062.png){ loading=lazy }
+
+    **/etc/default/grub**
+
+    ![/etc/default/grub](captures/img064.png){ loading=lazy }
+
+    **Édition de grub**
+
+    ![Édition de grub](captures/img065.png){ loading=lazy }
+
+    **update-grub**
+
+    ![update-grub](captures/img063.png){ loading=lazy }
+
+    **Partition swap avec fdisk**
+
+    ![Partition swap avec fdisk](captures/img066.png){ loading=lazy }
+
+    **mkswap / swapon**
+
+    ![mkswap / swapon](captures/img068.png){ loading=lazy }
+
+    **Ligne fstab de la swap**
+
+    ![Ligne fstab de la swap](captures/img067.png){ loading=lazy }
+
+    **swapon --show**
+
+    ![swapon --show](captures/img069.png){ loading=lazy }
+
+    **Mises à jour**
+
+    ![Mises à jour](captures/img070.png){ loading=lazy }
+
+    **Règles pare-feu RDP**
+
+    ![Règles pare-feu RDP](captures/img071.png){ loading=lazy }
+
+    **Bureau à distance + NLA**
+
+    ![Bureau à distance + NLA](captures/img072.png){ loading=lazy }
+
+    **netstat port 3389**
+
+    ![netstat port 3389](captures/img073.png){ loading=lazy }
+
+    **Connexion RDP du binôme**
+
+    ![Connexion RDP du binôme](captures/img074.png){ loading=lazy }
+
 ## Exercices
 
 **Exercice 1** : réduis l'affichage du menu GRUB à 2 secondes.

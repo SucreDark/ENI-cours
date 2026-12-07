@@ -216,6 +216,142 @@ Puis cocher le 2e port + pool, et dans **Avancé** :
 
 *Imprimantes et scanners* → **Propriétés du serveur d'impression** → **Avancé** → *Dossier du spouleur* : `E:\Imprimante`.
 
+## Captures de mon dossier
+
+??? example "Voir les captures (33)"
+
+    **DISKPART**
+
+    ![DISKPART](captures/img029.png){ loading=lazy }
+
+    **Formatage DATA**
+
+    ![Formatage DATA](captures/img030.png){ loading=lazy }
+
+    **Étiquettes ext4**
+
+    ![Étiquettes ext4](captures/img031.png){ loading=lazy }
+
+    **Étiquette xfs**
+
+    ![Étiquette xfs](captures/img032.png){ loading=lazy }
+
+    **lsblk -f**
+
+    ![lsblk -f](captures/img033.png){ loading=lazy }
+
+    **/services monté**
+
+    ![/services monté](captures/img035.png){ loading=lazy }
+
+    **Droits des dossiers de service**
+
+    ![Droits des dossiers de service](captures/img036.png){ loading=lazy }
+
+    **Partage caché en .ps1**
+
+    ![Partage caché en .ps1](captures/img038.png){ loading=lazy }
+
+    **Lecteur U: chez le binôme**
+
+    ![Lecteur U: chez le binôme](captures/img039.png){ loading=lazy }
+
+    **Fichier créé depuis U:**
+
+    ![Fichier créé depuis U:](captures/img040.png){ loading=lazy }
+
+    **Pilote HP**
+
+    ![Pilote HP](captures/img041.png){ loading=lazy }
+
+    **Choix du pilote**
+
+    ![Choix du pilote](captures/img042.png){ loading=lazy }
+
+    **Paramètres manuels**
+
+    ![Paramètres manuels](captures/img043.png){ loading=lazy }
+
+    **HP installée**
+
+    ![HP installée](captures/img044.png){ loading=lazy }
+
+    **Port TCP/IP HP**
+
+    ![Port TCP/IP HP](captures/img045.png){ loading=lazy }
+
+    **Connexion chez le binôme**
+
+    ![Connexion chez le binôme](captures/img047.png){ loading=lazy }
+
+    **HP par défaut chez le binôme**
+
+    ![HP par défaut chez le binôme](captures/img048.png){ loading=lazy }
+
+    **Ajout Xerox**
+
+    ![Ajout Xerox](captures/img049.png){ loading=lazy }
+
+    **Nouveau port TCP/IP**
+
+    ![Nouveau port TCP/IP](captures/img050.png){ loading=lazy }
+
+    **IP Xerox**
+
+    ![IP Xerox](captures/img051.png){ loading=lazy }
+
+    **Type de périphérique**
+
+    ![Type de périphérique](captures/img052.png){ loading=lazy }
+
+    **Pool d'imprimantes**
+
+    ![Pool d'imprimantes](captures/img053.png){ loading=lazy }
+
+    **Pilote Xerox**
+
+    ![Pilote Xerox](captures/img054.png){ loading=lazy }
+
+    **Get-Printer**
+
+    ![Get-Printer](captures/img055.png){ loading=lazy }
+
+    **Horaires 19h-3h**
+
+    ![Horaires 19h-3h](captures/img056.png){ loading=lazy }
+
+    **2e file en PowerShell**
+
+    ![2e file en PowerShell](captures/img057.png){ loading=lazy }
+
+    **Xerox Direction**
+
+    ![Xerox Direction](captures/img058.png){ loading=lazy }
+
+    **Ports de la 2e file**
+
+    ![Ports de la 2e file](captures/img059.png){ loading=lazy }
+
+    **Priorité 99**
+
+    ![Priorité 99](captures/img060.png){ loading=lazy }
+
+    **Dossier du spouleur**
+
+    ![Dossier du spouleur](captures/img061.png){ loading=lazy }
+
+    **/home sur PROFILS**
+
+    ![/home sur PROFILS](captures/img034.png){ loading=lazy }
+
+    **Droits NTFS commerciaux**
+
+    ![Droits NTFS commerciaux](captures/img037.png){ loading=lazy }
+
+    **Sécurité de l'imprimante HP**
+
+    ![Sécurité de l'imprimante HP](captures/img046.png){ loading=lazy }
+
 ## Exercices
 
 **Exercice 1** : avec DISKPART, sur le disque 1, passe en MBR, crée une partition principale de 15 Go, lettre E:, formatée en NTFS nommée DATA.

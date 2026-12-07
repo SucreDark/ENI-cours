@@ -28,6 +28,12 @@ Installer et configurer pas à pas deux postes clients en VM (VMware Workstation
 | [Partie 6 – Sauvegarde et restauration](p6-sauvegarde-restauration.md) | tar + cron + scp, image système, sauvegarde planifiée, points de restauration |
 | [Partie 7 – Pour aller plus loin](p7-pour-aller-plus-loin.md) | /var/log déplacé, montage CIFS, fichier d'échange, LVM sur /opt, Excel |
 
+## Mon dossier complet
+
+[:material-file-word: Télécharger mon dossier MSP (Word)](dossier-msp-systemes-clients.docx){ .md-button }
+
+Le dossier d'origine, complet. Les captures sont aussi dans chaque partie, rubrique « Captures de mon dossier ».
+
 ## Les machines
 
 | | Windows | Debian |

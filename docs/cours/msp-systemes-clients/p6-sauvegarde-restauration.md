@@ -120,6 +120,58 @@ vssadmin list shadowstorage
 
 Résultat : *Espace maximal du volume de cliché instantané : 5,03 Go (8 %)*.
 
+## Captures de mon dossier
+
+??? example "Voir les captures (12)"
+
+    **crontab**
+
+    ![crontab](captures/img080.png){ loading=lazy }
+
+    **Exécution du script**
+
+    ![Exécution du script](captures/img081.png){ loading=lazy }
+
+    **Disque de 60 Go**
+
+    ![Disque de 60 Go](captures/img083.png){ loading=lazy }
+
+    **wbadmin**
+
+    ![wbadmin](captures/img084.png){ loading=lazy }
+
+    **Disque SAUVEGARDE**
+
+    ![Disque SAUVEGARDE](captures/img085.png){ loading=lazy }
+
+    **Sauvegarder et restaurer**
+
+    ![Sauvegarder et restaurer](captures/img086.png){ loading=lazy }
+
+    **Destination réseau**
+
+    ![Destination réseau](captures/img087.png){ loading=lazy }
+
+    **Fréquence**
+
+    ![Fréquence](captures/img089.png){ loading=lazy }
+
+    **Passage à 12h45**
+
+    ![Passage à 12h45](captures/img090.png){ loading=lazy }
+
+    **Points de restauration 8 %**
+
+    ![Points de restauration 8 %](captures/img091.png){ loading=lazy }
+
+    **Réception chez le binôme**
+
+    ![Réception chez le binôme](captures/img082.png){ loading=lazy }
+
+    **Éléments sauvegardés**
+
+    ![Éléments sauvegardés](captures/img088.png){ loading=lazy }
+
 ## Exercices
 
 **Exercice 1** : écris un script qui archive `/home` et `/services` en `.tar.gz` avec la date dans le nom.

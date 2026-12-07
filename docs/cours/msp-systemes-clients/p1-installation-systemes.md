@@ -61,6 +61,22 @@ ping 10.107.200.89      # depuis Debian vers Windows
 ping 10.107.200.90      :: depuis Windows vers Debian
 ```
 
+## Captures de mon dossier
+
+??? example "Voir les captures (3)"
+
+    **VM Windows 11**
+
+    ![VM Windows 11](captures/img002.png){ loading=lazy }
+
+    **VM Debian 12**
+
+    ![VM Debian 12](captures/img003.png){ loading=lazy }
+
+    **Partitionnement Debian**
+
+    ![Partitionnement Debian](captures/img004.png){ loading=lazy }
+
 ## Exercices
 
 **Exercice 1** : crée une VM Debian « Deb12-XX » : 1 vCPU, 2 Go de RAM, 2 disques (20 Go et 40 Go), réseau en Bridged.

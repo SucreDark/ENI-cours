@@ -54,6 +54,30 @@ Tableau de bord : système, CPU, mémoire, disques, paquets à mettre à jour…
 !!! note "Installation"
     Mon dossier montre Webmin qui tourne (version 2.680) mais pas les commandes d'installation. Webmin n'est pas dans les dépôts Debian : on ajoute son dépôt avec le script officiel du site webmin.com, puis `apt install webmin`.
 
+## Captures de mon dossier
+
+??? example "Voir les captures (5)"
+
+    **MSI 7-Zip**
+
+    ![MSI 7-Zip](captures/img075.png){ loading=lazy }
+
+    **Webmin**
+
+    ![Webmin](captures/img076.png){ loading=lazy }
+
+    **Installation Remmina**
+
+    ![Installation Remmina](captures/img079.png){ loading=lazy }
+
+    **Remmina connecté au Windows**
+
+    ![Remmina connecté au Windows](captures/img078.png){ loading=lazy }
+
+    **Installation silencieuse 7-Zip**
+
+    ![Installation silencieuse 7-Zip](captures/img077.png){ loading=lazy }
+
 ## Exercices
 
 **Exercice 1** : installe 7-Zip en silencieux depuis le fichier .msi et vérifie l'installation.

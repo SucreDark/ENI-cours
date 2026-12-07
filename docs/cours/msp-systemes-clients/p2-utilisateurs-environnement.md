@@ -198,6 +198,106 @@ Et commenter à la main la ligne du DVD (`#deb cdrom:[Debian GNU/Linux 12 …]`)
     - **vimrc** : la capture montre `/etc/vim/vimrc.local~`. Le bon fichier est `/etc/vim/vimrc.local` (sans `~`), sinon Vim ne le lit pas.
     - **ANSSI** : les comptes admin avaient un mot de passe trop simple.
 
+## Captures de mon dossier
+
+??? example "Voir les captures (24)"
+
+    **Groupes Windows (PowerShell)**
+
+    ![Groupes Windows (PowerShell)](captures/img006.png){ loading=lazy }
+
+    **Groupes Windows (cmd)**
+
+    ![Groupes Windows (cmd)](captures/img007.png){ loading=lazy }
+
+    **Groupe en graphique**
+
+    ![Groupe en graphique](captures/img008.png){ loading=lazy }
+
+    **Dossier Procédures**
+
+    ![Dossier Procédures](captures/img009.png){ loading=lazy }
+
+    **Horaires de l'intérimaire**
+
+    ![Horaires de l'intérimaire](captures/img010.png){ loading=lazy }
+
+    **Stratégie de mot de passe**
+
+    ![Stratégie de mot de passe](captures/img018.png){ loading=lazy }
+
+    **Changement forcé à la 1re connexion**
+
+    ![Changement forcé à la 1re connexion](captures/img019.png){ loading=lazy }
+
+    **GPO : papier peint**
+
+    ![GPO : papier peint](captures/img020.png){ loading=lazy }
+
+    **GPO : registre**
+
+    ![GPO : registre](captures/img021.png){ loading=lazy }
+
+    **GPO : CD/DVD**
+
+    ![GPO : CD/DVD](captures/img022.png){ loading=lazy }
+
+    **GPO : gravure**
+
+    ![GPO : gravure](captures/img023.png){ loading=lazy }
+
+    **Pare-feu actif**
+
+    ![Pare-feu actif](captures/img024.png){ loading=lazy }
+
+    **Groupes Debian**
+
+    ![Groupes Debian](captures/img012.png){ loading=lazy }
+
+    **SSH**
+
+    ![SSH](captures/img015.png){ loading=lazy }
+
+    **SSH activé**
+
+    ![SSH activé](captures/img016.png){ loading=lazy }
+
+    **sources.list commenté**
+
+    ![sources.list commenté](captures/img026.png){ loading=lazy }
+
+    **vimrc**
+
+    ![vimrc](captures/img027.png){ loading=lazy }
+
+    **Paquet vim**
+
+    ![Paquet vim](captures/img028.png){ loading=lazy }
+
+    **Mots de passe dans KeePassXC**
+
+    ![Mots de passe dans KeePassXC](captures/img005.png){ loading=lazy }
+
+    **Comptes Windows**
+
+    ![Comptes Windows](captures/img011.png){ loading=lazy }
+
+    **2e administrateur**
+
+    ![2e administrateur](captures/img017.png){ loading=lazy }
+
+    **Fond d'écran imposé**
+
+    ![Fond d'écran imposé](captures/img025.png){ loading=lazy }
+
+    **Comptes Debian**
+
+    ![Comptes Debian](captures/img013.png){ loading=lazy }
+
+    **Mots de passe avec chpasswd**
+
+    ![Mots de passe avec chpasswd](captures/img014.png){ loading=lazy }
+
 ## Exercices
 
 **Exercice 1** : sous Windows, crée `grp_direction` en cmd, `grp_logistique` en PowerShell et `grp_commercial` en graphique.

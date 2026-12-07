@@ -149,6 +149,94 @@ Appréciation :
 !!! note "Les formules"
     Mon dossier montre le tableau rempli, pas les formules : celles-ci donnent les mêmes résultats (adapte les lettres de colonnes à ton fichier).
 
+## Captures de mon dossier
+
+??? example "Voir les captures (21)"
+
+    **Copie de /var/log**
+
+    ![Copie de /var/log](captures/img094.png){ loading=lazy }
+
+    **fstab /var/log**
+
+    ![fstab /var/log](captures/img093.png){ loading=lazy }
+
+    **/var/log monté**
+
+    ![/var/log monté](captures/img092.png){ loading=lazy }
+
+    **Dossier et identifiants CIFS**
+
+    ![Dossier et identifiants CIFS](captures/img095.png){ loading=lazy }
+
+    **Montage CIFS**
+
+    ![Montage CIFS](captures/img099.png){ loading=lazy }
+
+    **fstab CIFS**
+
+    ![fstab CIFS](captures/img098.png){ loading=lazy }
+
+    **Test d'écriture**
+
+    ![Test d'écriture](captures/img097.png){ loading=lazy }
+
+    **sysdm.cpl**
+
+    ![sysdm.cpl](captures/img100.png){ loading=lazy }
+
+    **Propriétés système**
+
+    ![Propriétés système](captures/img101.png){ loading=lazy }
+
+    **Options de performances**
+
+    ![Options de performances](captures/img102.png){ loading=lazy }
+
+    **C: sans fichier d'échange**
+
+    ![C: sans fichier d'échange](captures/img103.png){ loading=lazy }
+
+    **E: géré par le système**
+
+    ![E: géré par le système](captures/img104.png){ loading=lazy }
+
+    **pagefile sur E:**
+
+    ![pagefile sur E:](captures/img105.png){ loading=lazy }
+
+    **Nouveaux disques**
+
+    ![Nouveaux disques](captures/img106.png){ loading=lazy }
+
+    **Création LVM**
+
+    ![Création LVM](captures/img107.png){ loading=lazy }
+
+    **Copie de /opt**
+
+    ![Copie de /opt](captures/img108.png){ loading=lazy }
+
+    **fstab /opt**
+
+    ![fstab /opt](captures/img109.png){ loading=lazy }
+
+    **/opt monté**
+
+    ![/opt monté](captures/img110.png){ loading=lazy }
+
+    **Tableau Excel rempli**
+
+    ![Tableau Excel rempli](captures/img112.png){ loading=lazy }
+
+    **Fichier .smbcred**
+
+    ![Fichier .smbcred](captures/img096.png){ loading=lazy }
+
+    **Vérification après redémarrage**
+
+    ![Vérification après redémarrage](captures/img111.png){ loading=lazy }
+
 ## Exercices
 
 **Exercice 1** : déplace `/var/log` sur une nouvelle partition xfs sans perdre de journaux, de façon permanente, puis vérifie que les journaux s'écrivent.
