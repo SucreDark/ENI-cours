@@ -7,7 +7,6 @@ tags:
 
 !!! abstract "En bref"
     - **ITIL** = *Information Technology Infrastructure Library* : les **bonnes pratiques** pour un SI le plus efficace et efficient possible.
-    - Fin des années 80 : créé par le gouvernement britannique (42 livres) · **v2** (2004, 9 livres) · **v3** (2007, 5 livres, **cycle de vie des services**) · **ITIL 4** (2020).
     - Normes liées : **ISO 9001** (qualité par les processus), **ISO 20000** (gestion des SI, 13 processus).
     - Acteurs : **OGC** (propriétaire), **Axelos** (gère ITIL depuis 2014), organismes de certification, **ITSMF** (association d'utilisateurs).
 
@@ -24,20 +23,7 @@ tags:
 | **ISO 9001** | Pour tous les secteurs d'activité : système de gestion de la qualité par les processus |
 | **ISO 20000** | Norme internationale spécifique à la gestion des SI, en **13 processus** (définis dans ITIL). Plus facile à obtenir avec ISO 9001 et ITIL v2 minimum |
 
-## 3. Historique
-
-!!! note "Partie tirée du support de cours"
-    L'historique n'est pas dans mes notes : il vient du support de cours.
-
-| Date | Étape | Le SI est… |
-|---|---|---|
-| Fin des années 80 | Étude du gouvernement britannique sur les pratiques de gestion de l'information → bibliothèque de **42 livres** « ITIL » | un fournisseur de **moyens** |
-| 1991 | Forum d'échange entre utilisateurs → deviendra l'**ITSMF** | |
-| 2004 | **ITIL v2** : 9 livres centraux, processus de sécurité et **SLA** | un fournisseur de **services** |
-| 2007 | **ITIL v3** : 5 livres centraux, notion de **cycle de vie des services** | |
-| Janvier 2020 | **ITIL 4** : pas une nouvelle version mais un dépoussiérage de la v3, en gardant les principes fondamentaux | |
-
-## 4. ITIL v3
+## 3. ITIL v3
 
 ITIL accompagne le passage d'une **gestion de projets** à une **gestion de services**.
 
@@ -58,9 +44,9 @@ Contenu :
 | Organismes de formation et formateurs agréés | Formations ITIL |
 | Experts et consultants | Conseil en gestion de service, certifiés ITIL |
 
-## 5. ITIL 4
+## 4. ITIL 4
 
-ITIL 4 n'est pas une nouvelle version mais la **4e génération industrielle**. Nouveautés :
+ITIL 4 : la **4e génération industrielle**. Nouveautés :
 
 - gestion de projet **Agile** ;
 - le **Lean** ;
@@ -78,22 +64,12 @@ ITIL 4 n'est pas une nouvelle version mais la **4e génération industrielle**. 
 ??? success "Correction"
     ISO 9001 : qualité par les processus, pour tous les secteurs · ISO 20000 : spécifique à la gestion des SI, 13 processus définis dans ITIL.
 
-**Exercice 3** : remets dans l'ordre et associe : ITIL 4, ITIL v2, ITIL v3, création (42 livres) / 5 livres et cycle de vie, 9 livres et SLA, dépoussiérage.
-
-??? success "Correction"
-    Création fin des années 80 (42 livres) → v2 en 2004 (9 livres, SLA) → v3 en 2007 (5 livres, cycle de vie des services) → ITIL 4 en 2020 (dépoussiérage).
-
-**Exercice 4** : quel changement de vision du SI apparaît avec ITIL v2 ?
-
-??? success "Correction"
-    Le SI passe de fournisseur de **moyens** à fournisseur de **services**.
-
-**Exercice 5** : qui est propriétaire d'ITIL ? Qui le gère ? Qu'est-ce que l'ITSMF ?
+**Exercice 3** : qui est propriétaire d'ITIL ? Qui le gère ? Qu'est-ce que l'ITSMF ?
 
 ??? success "Correction"
     Propriétaire : l'**OGC** · gestion : **Axelos** (depuis 2014) · ITSMF : association d'utilisateurs d'ITIL.
 
-**Exercice 6** : cite les 3 nouveautés d'ITIL 4.
+**Exercice 4** : cite les 3 nouveautés d'ITIL 4.
 
 ??? success "Correction"
     Agile, Lean, Cloud.

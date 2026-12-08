@@ -13,7 +13,6 @@ tags:
 ## Module 1 – Présentation d'ITIL et historique
 
 - **ITIL** = *Information Technology Infrastructure Library* : les **bonnes pratiques** pour un SI le plus efficace et efficient possible.
-- Fin des années 80 : créé par le gouvernement britannique (42 livres) · **v2** (2004, 9 livres) · **v3** (2007, 5 livres, **cycle de vie des services**) · **ITIL 4** (2020).
 - Normes liées : **ISO 9001** (qualité par les processus), **ISO 20000** (gestion des SI, 13 processus).
 - Acteurs : **OGC** (propriétaire), **Axelos** (gère ITIL depuis 2014), organismes de certification, **ITSMF** (association d'utilisateurs).
 

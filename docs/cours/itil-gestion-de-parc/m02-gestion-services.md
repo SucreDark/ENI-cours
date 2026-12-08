@@ -165,4 +165,4 @@ Représente les **rôles et responsabilités** de chacun pour une action.
 **Exercice 11** : que signifient DSI, SLA et OLA ?
 
 ??? success "Correction"
-    DSI : Direction des systèmes d'information · SLA : Service Level Agreement (contrat de niveau de service) · OLA : Operational Level Agreement.
+    DSI : Direction des systèmes d'information · SLA : Service Level Agreement (contrat de niveau de service) · OLA : Operational Level Agreement (accord de niveau opérationnel).
