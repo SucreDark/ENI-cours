@@ -12,6 +12,12 @@ tags:
 !!! tip "Où j'en suis"
     Modules 1 à 4 terminés (sur 9), prochaine étape : **Module 5**.
 
+## ITIL 4 : les 34 pratiques
+
+[![ITIL 4 : les 34 pratiques](images/itil4-34-pratiques.png){ width="100%" }](images/itil4-34-pratiques.png)
+
+<small>Clique sur l'image pour l'ouvrir en grand.</small>
+
 ## Modules du cours
 
 | Module | Avancement |
