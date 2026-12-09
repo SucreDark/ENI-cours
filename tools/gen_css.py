@@ -9,6 +9,7 @@ COURS = {
  "administration-linux": ("#6d4c41", "fontawesome/brands/linux"),
  "msp-systemes-clients": ("#5e35b1", "material/briefcase"),
  "itil-gestion-de-parc": ("#00838f", "material/clipboard-list"),
+ "glpi": ("#ad1457", "material/ticket-account"),
  "infrastructures-reseaux": ("#1565c0", "material/router-network"),
  "services-reseau-microsoft": ("#283593", "material/server-network"),
  "msp-services-reseau": ("#8e24aa", "material/briefcase"),

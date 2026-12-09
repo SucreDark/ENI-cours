@@ -493,7 +493,7 @@
     d0.setDate(d0.getDate() - 3); d1.setDate(d1.getDate() + 3);
     var tot = d1 - d0; function pos(iso) { return 100 * (new Date(iso + "T00:00:00") - d0) / tot; }
     function couleur(c) { if (/stage/i.test(c.titre)) return "#8e24aa"; if (/valuation/i.test(c.titre)) return "#e53935"; var m = c.url.match(/cours\/([^\/]+)\//); return m ? E.cours(m[1]).couleur : "#607d8b"; }
-    var COURT = { "utilisation-linux": "Linux", "administration-linux": "Admin Linux", "msp-systemes-clients": "MSP clients", "itil-gestion-de-parc": "ITIL / parc",
+    var COURT = { "utilisation-linux": "Linux", "administration-linux": "Admin Linux", "msp-systemes-clients": "MSP clients", "itil-gestion-de-parc": "ITIL / parc", "glpi": "GLPI",
       "infrastructures-reseaux": "Infra réseaux", "services-reseau-microsoft": "Services réseau MS", "msp-services-reseau": "MSP réseau", "scripting-bash": "Bash",
       "powershell": "PowerShell", "automatisation-ia-mco": "IA / MCO", "virtualisation-serveurs": "Virtualisation", "services-cloud": "Cloud",
       "sauvegarde-restauration": "Sauvegarde", "reseau-et-securite": "Réseau & sécu", "supervision": "Supervision" };

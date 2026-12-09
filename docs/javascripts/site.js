@@ -379,7 +379,7 @@
         else ecrire("open: " + esc(a[0]) + " : introuvable", "err");
       },
       cat: function (a) {
-        if (a[0] && /lisez-moi/i.test(a[0])) ecrire("Bienvenue dans ~/formation-eni.\n18 cours, des exercices corrigés, des outils de révision.\nTape <b>help</b> pour la liste des commandes. Bon courage pour les évaluations du 14/06/2027 !", "pre");
+        if (a[0] && /lisez-moi/i.test(a[0])) ecrire("Bienvenue dans ~/formation-eni.\n19 cours, des exercices corrigés, des outils de révision.\nTape <b>help</b> pour la liste des commandes. Bon courage pour les évaluations du 14/06/2027 !", "pre");
         else ecrire("cat: " + esc(a[0] || "") + ": Aucun fichier ou dossier de ce type", "err");
       },
       tree: function () {

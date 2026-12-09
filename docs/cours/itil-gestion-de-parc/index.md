@@ -1,16 +1,16 @@
 ---
 tags:
-  - En cours
+  - Terminé
 ---
 
 # Sensibilisation ITIL et Gestion de parc
 
-<span class="statut en-cours">En cours</span> · :material-calendar: 07/12 → 18/12/2026
+<span class="statut termine">Terminé</span> · :material-calendar: 07/12 → 11/12/2026
 
-2 semaines.
+1 semaine.
 
 !!! tip "Où j'en suis"
-    Modules 1 à 9 terminés, prochaine étape : **GLPI** (2e semaine).
+    Cours **terminé** ✅ (9 modules). Prochain cours : **GLPI** (14/12).
 
 ## ITIL 4 : les 34 pratiques
 
@@ -31,4 +31,3 @@ tags:
 | [Module 7 – Les publications centrales : amélioration continue des services](m07-amelioration-continue.md) | <span class="statut termine">Terminé</span> |
 | [Module 8 – Savoirs, savoir-faire et savoir-être](m08-savoirs.md) | <span class="statut termine">Terminé</span> |
 | [Module 9 – Assistance avec GLPI](m09-assistance-glpi.md) | <span class="statut termine">Terminé</span> |
-| 2e semaine – GLPI | <span class="statut a-venir">À venir</span> |
