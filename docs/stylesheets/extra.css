@@ -126,3 +126,16 @@ body[data-md-color-scheme] {
 
 /* Cases à cocher des TP cliquables */
 .md-typeset .task-list-control { cursor:pointer; }
+
+/* ===== Code couleur repris des notes manuscrites (ITIL M6) ===== */
+.prio { display:inline-block; min-width:2.2em; padding:.15em .7em; border-radius:999px; font-weight:700; text-align:center; color:#111; }
+.prio.p1 { background:#ef5350; }
+.prio.p2 { background:#ff8a50; }
+.prio.p3 { background:#ffd54f; }
+.prio.p4 { background:#9ccc65; }
+.prio.p5 { background:#64b5f6; }
+.nuage { display:inline-block; padding:.1em .55em; border-radius:.8em; border:2px solid currentColor; }
+.nuage.rose   { color:#f06292; }
+.nuage.bleu   { color:#64b5f6; }
+.nuage.vert   { color:#9ccc65; }
+.nuage.violet { color:#b388ff; }
