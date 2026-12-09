@@ -15,7 +15,7 @@ hide:
 </div>
 
 !!! tip "Cette semaine : Sensibilisation ITIL et Gestion de parc"
-    07/12 → 18/12/2026 · **Modules 1 à 4 terminés** sur 9 (prochaine étape : module 5)
+    07/12 → 18/12/2026 · **Modules 1 à 6 terminés** sur 9 (prochaine étape : module 7)
     [:octicons-arrow-right-24: Ouvrir le cours](cours/itil-gestion-de-parc/index.md)
 
 ## Ma progression

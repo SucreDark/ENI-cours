@@ -10,7 +10,7 @@ tags:
 2 semaines.
 
 !!! tip "Où j'en suis"
-    Modules 1 à 4 terminés (sur 9), prochaine étape : **Module 5**.
+    Modules 1 à 6 terminés (sur 9), prochaine étape : **Module 7**.
 
 ## ITIL 4 : les 34 pratiques
 
@@ -26,4 +26,6 @@ tags:
 | [Module 2 – La gestion des services](m02-gestion-services.md) | <span class="statut termine">Terminé</span> |
 | [Module 3 – Les publications centrales : stratégie et conception des services](m03-strategie-conception.md) | <span class="statut termine">Terminé</span> |
 | [Module 4 – La transition des services](m04-transition-services.md) | <span class="statut termine">Terminé</span> |
-| Modules 5 à 9 | <span class="statut a-venir">À venir</span> |
+| [Module 5 – Découverte de GLPI](m05-glpi.md) | <span class="statut termine">Terminé</span> |
+| [Module 6 – Les publications centrales : exploitation des services](m06-exploitation-services.md) | <span class="statut termine">Terminé</span> |
+| Modules 7 à 9 | <span class="statut a-venir">À venir</span> |

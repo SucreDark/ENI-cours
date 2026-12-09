@@ -51,3 +51,36 @@ tags:
 - Une bonne base de connaissance (**SKMS**) n'est pas une base qui contient beaucoup de choses, c'est une base **utilisée**.
 
 [:octicons-arrow-right-24: Voir le module](../cours/itil-gestion-de-parc/m04-transition-services.md)
+
+## Module 5 – Découverte de GLPI
+
+- **GLPI** = *Gestion Libre de Parc Informatique* : logiciel libre (licence **GPL**) pour gérer un **parc informatique** et un **centre de services**.
+- **ITSM** = *Information Technology Service Management* : GLPI est conforme aux pratiques ITIL.
+- 2 interfaces : **simplifiée** (utilisateurs finaux) et **standard** (techniciens et administrateurs).
+- 4 recherches : **rapide**, **multicritères**, **avancée** (`^`, `$`, `NULL`…), **sauvegardée**.
+- Menu **Parc**, **modification massive**, **fiche élément**.
+
+| Commande | Rôle |
+|---|---|
+| `^` | Début d'un champ |
+| `$` | Fin d'un champ |
+| `NULL` | Rechercher les champs vides |
+| `^$` | Rechercher une valeur exacte |
+| `NULL` | Vérifier qu'un champ est vide |
+| `Nb` | Comparaison de dates avec un nombre de mois |
+| `^` | Tester le début d'un champ |
+| `$` | Tester la fin d'un champ |
+| `^$` | Tester une valeur exacte |
+| `[Année]-[Mois]-[Jour]` | Tester un champ date |
+
+[:octicons-arrow-right-24: Voir le module](../cours/itil-gestion-de-parc/m05-glpi.md)
+
+## Module 6 – Les publications centrales : exploitation des services
+
+- **Objectif** : assurer le bon fonctionnement quotidien du SI en respectant les niveaux de service convenus.
+- **4 fonctions ITIL v3** : centre de services, gestion technique, gestion des opérations, gestion des applications.
+- **Centre de services** (Service Desk) : point de contact unique entre les utilisateurs et la DSI.
+- Notions : **événement**, **incident**, **problème**, **erreur connue**.
+- Processus : exécution des requêtes, gestion des accès, des incidents (**priorité = impact × urgence**), des problèmes (**KEDB**), des événements (4 types).
+
+[:octicons-arrow-right-24: Voir le module](../cours/itil-gestion-de-parc/m06-exploitation-services.md)
