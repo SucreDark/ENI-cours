@@ -6,7 +6,7 @@ tags:
 # Module 5 – Découverte de GLPI
 
 !!! abstract "En bref"
-    - **GLPI** = *Gestion Libre de Parc Informatique* : logiciel libre (licence **GPL**) pour gérer un **parc informatique** et un **centre de services**.
+    - **GLPI** = *Gestionnaire Libre de Parc Informatique* : logiciel libre (licence **GPL**) pour gérer un **parc informatique** et un **centre de services**.
     - **ITSM** = *Information Technology Service Management* : GLPI est conforme aux pratiques ITIL.
     - 2 interfaces : **simplifiée** (utilisateurs finaux) et **standard** (techniciens et administrateurs).
     - 4 recherches : **rapide**, **multicritères**, **avancée** (`^`, `$`, `NULL`…), **sauvegardée**.
@@ -14,7 +14,7 @@ tags:
 
 ## 1. Présentation de GLPI
 
-**GLPI** : *Gestion Libre de Parc Informatique*.
+**GLPI** : *Gestionnaire Libre de Parc Informatique*.
 
 GLPI est un **logiciel libre** permettant de gérer un **parc informatique** et un **centre de services** (support informatique).
 
@@ -182,7 +182,7 @@ Accessible en **cliquant sur un élément** de l'inventaire. Elle contient toute
 **Exercice 1** : que signifient GLPI et ITSM ? Sous quelle licence est GLPI ?
 
 ??? success "Correction"
-    GLPI : Gestion Libre de Parc Informatique · ITSM : Information Technology Service Management (gestion des services informatiques) · licence **GPL**.
+    GLPI : Gestionnaire Libre de Parc Informatique · ITSM : Information Technology Service Management (gestion des services informatiques) · licence **GPL**.
 
 **Exercice 2** : cite les 4 fonctionnalités principales de gestion de parc.
 

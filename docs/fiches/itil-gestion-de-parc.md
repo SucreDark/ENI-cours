@@ -54,7 +54,7 @@ tags:
 
 ## Module 5 – Découverte de GLPI
 
-- **GLPI** = *Gestion Libre de Parc Informatique* : logiciel libre (licence **GPL**) pour gérer un **parc informatique** et un **centre de services**.
+- **GLPI** = *Gestionnaire Libre de Parc Informatique* : logiciel libre (licence **GPL**) pour gérer un **parc informatique** et un **centre de services**.
 - **ITSM** = *Information Technology Service Management* : GLPI est conforme aux pratiques ITIL.
 - 2 interfaces : **simplifiée** (utilisateurs finaux) et **standard** (techniciens et administrateurs).
 - 4 recherches : **rapide**, **multicritères**, **avancée** (`^`, `$`, `NULL`…), **sauvegardée**.
@@ -84,3 +84,31 @@ tags:
 - Processus : exécution des requêtes, gestion des accès, des incidents (**priorité = impact × urgence**), des problèmes (**KEDB**), des événements (4 types).
 
 [:octicons-arrow-right-24: Voir le module](../cours/itil-gestion-de-parc/m06-exploitation-services.md)
+
+## Module 7 – Les publications centrales : amélioration continue des services
+
+- **CSI** = *Continual Service Improvement* : améliorer en permanence la qualité des services et leur rentabilité.
+- Indicateurs : **KPI** (mesurer les résultats), **CSF** (facteur clé de succès), **baseline** (état de référence).
+- 3 types de métriques : **technique**, **processus**, **service**.
+- **Roue de Deming (PDCA)** : Plan → Do → Check → Act, en boucle.
+
+[:octicons-arrow-right-24: Voir le module](../cours/itil-gestion-de-parc/m07-amelioration-continue.md)
+
+## Module 8 – Savoirs, savoir-faire et savoir-être
+
+- **Technicien support** : résoudre les incidents et problèmes des utilisateurs en assurant le bon fonctionnement du SI.
+- 3 types de compétences : **savoir** (connaissances), **savoir-faire** (compétences), **savoir-être** (aptitudes).
+- Savoir : veille technologique + **base de connaissances** (wiki, intranet, GLPI…).
+- Savoir-faire : **communication** externe / interne, verbale / non verbale.
+- Savoir-être : sang-froid, disponibilité, écoute, facilité de parole, adaptation.
+
+[:octicons-arrow-right-24: Voir le module](../cours/itil-gestion-de-parc/m08-savoirs.md)
+
+## Module 9 – Assistance avec GLPI
+
+- **GLPI** : outil de gestion de parc et de tickets conforme aux bonnes pratiques ITIL.
+- Un **ticket** permet de solliciter la DSI pour un **incident** ou une **demande**.
+- 3 canaux de création : **GLPI**, **mail**, **téléphone**.
+- Cycle de vie : nouveau → en cours (attribué) → en cours (planifié) ou en attente → résolu → clos.
+
+[:octicons-arrow-right-24: Voir le module](../cours/itil-gestion-de-parc/m09-assistance-glpi.md)
