@@ -89,17 +89,16 @@ Représente les **rôles et responsabilités** de chacun pour une action.
 
 ## 7. Cycle de vie des services
 
+```mermaid
+flowchart TB
+    A(["1. Stratégie des services<br/>idée exprimant un besoin"]) --> B(["2. Conception des services<br/>étude, conception et définition des besoins"])
+    B --> C(["3. Transition des services<br/>mise en place et passage en production"])
+    C --> D(["4. Exploitation des services<br/>analyse des retours et fonctionnement du service"])
+    D -.-> E(["⟳ Amélioration continue"])
+    E -.-> A
 ```
-1. Stratégie       idée exprimant un besoin
-        ↓
-2. Conception      étude, conception et définition des besoins
-        ↓
-3. Transition      mise en place et passage en production
-        ↓
-4. Exploitation    analyse des retours et fonctionnement du service
 
-   ⟳ Amélioration continue : accompagne tout le cycle de vie
-```
+L'amélioration continue accompagne tout le cycle de vie des services.
 
 ## 8. Vocabulaire à connaître
 

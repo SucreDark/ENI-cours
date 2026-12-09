@@ -144,13 +144,10 @@ Les **indicateurs** permettent de vérifier :
 
 La disponibilité dépend de 2 éléments : la **fiabilité** et la **maintenabilité**.
 
-```
-   Fiabilité                         Maintenabilité
-   fonctionner durablement           être remis en fonctionnement
-   avec un minimum d'incidents       après une panne
-              \                     /
-               \                   /
-                   Disponibilité
+```mermaid
+flowchart TB
+    F(["Fiabilité<br/>fonctionner durablement<br/>avec un minimum d'incidents"]) --> D(["Disponibilité"])
+    M(["Maintenabilité<br/>être remis en fonctionnement<br/>après une panne"]) --> D
 ```
 
 | Terme | Définition |
