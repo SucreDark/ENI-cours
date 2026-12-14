@@ -173,3 +173,54 @@ en modifiant le **registre** de façon conviviale. Prépare aux GPO de domaine.
 | `HKEY_CURRENT_CONFIG` | Profil matériel utilisé |
 
 [:octicons-arrow-right-24: Voir le module](../cours/systemes-clients-microsoft/m13-strategies-groupe-locales.md)
+
+## Révision – Fiche commandes Windows
+
+Toutes les commandes **cmd** et **PowerShell** vues en Base des réseaux (M5) et en Systèmes clients Microsoft (M3 à M13), rangées par thème. Rien de plus que le cours.
+
+| Commande | Rôle |
+|---|---|
+| `$PSVersionTable` | Version de PowerShell |
+| `Get-Command new-*user*` | Trouver une commande (jokers `*`) |
+| `Get-Help x` · `-Examples` · `-ShowWindow` · `-Online` | Aide, exemples, fenêtre, site MS |
+| `Help about_*` | Liste des concepts |
+| `Update-Help` (`-Force`) | Mettre l'aide à jour (admin) |
+| `Get-Alias` | Alias (`dir`/`ls`/`gci` = `Get-ChildItem`) |
+| `Get-ChildItem -Path C:\Users` | Lister un dossier |
+| `Get-Content fichier` | Afficher un fichier (`gc`, `type`, `cat`) |
+| `Set-Location C:\` | Changer de dossier (`cd`) |
+| `x \| Select *` · `(x).Propriete` | Toutes les propriétés · une seule |
+| `ipconfig` / `ipconfig /all` | Config IP / détaillée (MAC, DHCP, DNS) |
+| `ipconfig /release` · `/renew` | Libérer · redemander une IP DHCP |
+| `ipconfig /flushdns` · `/displaydns` · `/registerdns` | Vider · afficher le cache DNS · réenregistrer |
+| `ping -n 4 IP` · `ping -t IP` | 4 requêtes · en continu (Ctrl+C) |
+| `tracert /d /h 15 /w 1000 nom` | Route : sans noms, 15 sauts max, attente ms (`/4` `/6`) |
+| `nslookup nom` | Résolution DNS |
+| `netstat -an` · `-a` · `-n` · `-r` · `-e` | Connexions/ports · routage · stats |
+| `net user Romain * /add` | Créer (mot de passe masqué) |
+| `net localgroup L_Groupe Romain /add` | Ajouter à un groupe |
+| `whoami` · `/user` · `/groups` | Jeton d'accès, SID, groupes |
+| `Get-Acl M:\2022` · `(Get-Acl M:\2022).Access` | Droits NTFS · détail |
+| `Set-Acl` | Modifier une ACL |
+| `net share commun=d:\Dossier /grant:"utilisateurs authentifiés",FULL` | Partager (cmd) |
+| `New-SmbShare -Name X -Path D:\X -FullAccess "Authenticated Users"` | Partager (PS) |
+| `Get-SmbShare` · `Get-SmbShareAccess N$` | Lister · qui accède |
+| `net view` | Lister les partages |
+| `net use z: \\serveur\partage` | Lecteur réseau (cmd) |
+| `New-SmbMapping -LocalPath 'R:' -RemotePath '\\SRV\Partage'` | Lecteur réseau (PS) |
+| `mstsc /v:serveur` | Bureau à distance |
+| `msinfo32` | Détail du matériel |
+| `driverquery /v /fo CSV > pilotes.csv` · `/si` | Pilotes installés · signés |
+| `pnputil /enum-drivers` · `/add-driver x.inf` | Pilotes tiers · ajout au magasin |
+| `Get-Printer -Name "HP" \| Select Name,Shared,ShareName,PortName` | Imprimantes |
+| `shutdown /r /t 0` · `shutdown /r /o` | Redémarrer · redémarrer dans **WinRE** |
+| `sysprep.exe /oobe /generalize /shutdown` | Généraliser un master (`C:\Windows\System32\sysprep`) |
+| `Get-WinEvent -LogName System -Oldest -MaxEvents 1` | Plus vieil événement |
+| `Get-EventLog -LogName Security \| Where EventID -eq 4624` | Ouvertures de session |
+| `>` / `>>` | Sortie → fichier (écrase / ajoute) |
+| `2>` / `2>>` | Erreurs → fichier |
+| `> log.txt 2>&1` | Sortie **et** erreurs |
+| `2>$null` | Erreurs dans le vide |
+| `a \| b` | Sortie de `a` → entrée de `b` |
+
+[:octicons-arrow-right-24: Voir le module](../cours/systemes-clients-microsoft/revision-commandes-windows.md)

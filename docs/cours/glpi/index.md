@@ -1,19 +1,21 @@
 ---
 tags:
-  - À venir
+  - En cours
 ---
 
 # GLPI
 
-<span class="statut a-venir">À venir</span> · :material-calendar: 14/12 → 18/12/2026
+<span class="statut en-cours">En cours</span> · :material-calendar: 14/12 → 18/12/2026
 
 1 semaine, 6 modules.
 
 !!! tip "Où j'en suis"
-    Cours pas encore commencé. Prochaine étape : **Module 1**.
+    Modules **1 et 2 terminés** (sur 6). Prochaine étape : **Module 3**.
 
 ## Modules du cours
 
 | Module | Avancement |
 |---|---|
-| Modules 1 à 6 | <span class="statut a-venir">À venir</span> |
+| [Module 1 – Présentation et installation de GLPI](m01-installation-glpi.md) | <span class="statut termine">Terminé</span> |
+| [Module 2 – Authentification AD – Habilitations](m02-authentification-ad.md) | <span class="statut termine">Terminé</span> |
+| Modules 3 à 6 | <span class="statut a-venir">À venir</span> |

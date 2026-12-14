@@ -10,12 +10,12 @@ hide:
   <div class="barre-fenetre"><i></i><i></i><i></i><span>user@eni: ~/formation-eni</span></div>
   <div class="ligne"><span class="p">user@eni:~$</span> cd ~/formation-eni && cat BIENVENUE.txt</div>
   <span class="typed" data-text="Mes cours ENI">Mes cours ENI</span>
-  <div class="ligne sortie">19 cours au programme : 7 terminés · 0 en cours · 12 à venir · exercices corrigés en fin de page</div>
+  <div class="ligne sortie">19 cours au programme : 7 terminés · 1 en cours · 11 à venir · exercices corrigés en fin de page</div>
   <div class="ligne"><span class="p">user@eni:~$</span> <span class="sortie">stage le 05/04/2027 · évaluations finales le 14/06/2027</span></div>
 </div>
 
-!!! tip "Prochain cours : GLPI"
-    14/12 → 18/12/2026 · 6 modules · Sensibilisation ITIL et Gestion de parc **terminé** ✅
+!!! tip "Cette semaine : GLPI"
+    14/12 → 18/12/2026 · **Modules 1 et 2 terminés** sur 6 (prochaine étape : module 3)
     [:octicons-arrow-right-24: Ouvrir le cours](cours/glpi/index.md)
 
 ## Ma progression
@@ -76,7 +76,7 @@ hide:
 
 -   :material-ticket-account:{ .lg style="color:#ad1457" } **GLPI**
 
-    <span class="statut a-venir">À venir</span> · 14/12 → 18/12/2026
+    <span class="statut en-cours">En cours</span> · 14/12 → 18/12/2026
 
     [:octicons-arrow-right-24: Ouvrir](cours/glpi/index.md)
 
@@ -159,7 +159,7 @@ hide:
 | 16/11 → 27/11/2026 | [Administration d'une distribution GNU/Linux](cours/administration-linux/index.md) | <span class="statut termine">Terminé</span> |
 | 30/11 → 04/12/2026 | [Mise en situation professionnelle : systèmes clients](cours/msp-systemes-clients/index.md) | <span class="statut termine">Terminé</span> |
 | 07/12 → 11/12/2026 | [Sensibilisation ITIL et Gestion de parc](cours/itil-gestion-de-parc/index.md) | <span class="statut termine">Terminé</span> |
-| 14/12 → 18/12/2026 | [GLPI](cours/glpi/index.md) | <span class="statut a-venir">À venir</span> |
+| 14/12 → 18/12/2026 | [GLPI](cours/glpi/index.md) | <span class="statut en-cours">En cours</span> |
 | 21/12/2026 → 08/01/2027 | [Les infrastructures réseaux](cours/infrastructures-reseaux/index.md) | <span class="statut a-venir">À venir</span> |
 | 11/01 → 22/01/2027 | [Services réseau en environnement Microsoft](cours/services-reseau-microsoft/index.md) | <span class="statut a-venir">À venir</span> |
 | 25/01 → 29/01/2027 | [Mise en situation professionnelle : services réseau](cours/msp-services-reseau/index.md) | <span class="statut a-venir">À venir</span> |

@@ -145,6 +145,8 @@ nav:
     - cours/msp-systemes-clients/index.md
   - Sensibilisation ITIL et Gestion de parc:
     - cours/itil-gestion-de-parc/index.md
+  - GLPI:
+    - cours/glpi/index.md
   - Les infrastructures réseaux:
     - cours/infrastructures-reseaux/index.md
   - Services réseau en environnement Microsoft:
