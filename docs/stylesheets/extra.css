@@ -160,3 +160,4 @@ body[data-md-color-scheme] {
   --md-mermaid-node-bg-color: transparent;
   --md-mermaid-node-fg-color: #b388ff;
 }
+:root, [data-md-color-scheme], [data-md-color-accent] { --md-mermaid-node-bg-color: #b388ff22; }

@@ -45,7 +45,7 @@ Utilisé notamment par **ARP** (recherche d'une adresse MAC) et **DHCP** (obtent
 
 ```mermaid
 flowchart LR
-    PC1["PC1<br/>192.168.1.10"] --> SW1[Switch] --> R{{"Routeur<br/>(passerelle)"}} --> SW2[Switch] --> PC2["PC2<br/>192.168.2.10"]
+    PC1(["PC1<br/>192.168.1.10"]) --> SW1([Switch]) --> R{{"Routeur<br/>(passerelle)"}} --> SW2([Switch]) --> PC2(["PC2<br/>192.168.2.10"])
 ```
 
 ## 3. Le sur-réseau (supernetting)

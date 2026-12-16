@@ -12,9 +12,9 @@ tags:
 
 ```mermaid
 flowchart LR
-    A["Poste A<br/>192.168.5.1/24<br/>GW 192.168.5.254"] --- R1["Routeur 1<br/>192.168.5.254<br/>203.0.113.1/30"]
-    R1 --- R2["Routeur 2<br/>203.0.113.2/30<br/>192.168.10.254"]
-    R2 --- B["Poste B<br/>192.168.10.1/24<br/>GW 192.168.10.254"]
+    A(["Poste A<br/>192.168.5.1/24<br/>GW 192.168.5.254"]) --- R1(["Routeur 1<br/>192.168.5.254<br/>203.0.113.1/30"])
+    R1 --- R2(["Routeur 2<br/>203.0.113.2/30<br/>192.168.10.254"])
+    R2 --- B(["Poste B<br/>192.168.10.1/24<br/>GW 192.168.10.254"])
 ```
 
 1. A voit que B n'est pas dans son réseau → il envoie à sa **passerelle** (MAC trouvée dans son **cache ARP**)

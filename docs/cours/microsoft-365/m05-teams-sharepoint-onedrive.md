@@ -59,10 +59,10 @@ Interface en 3 volets : gauche, central, principal.
 
 ```mermaid
 flowchart TB
-    E["Équipe<br/>propriétaires + membres"] --> G[Canal Général]
-    E --> C1[Canal Groupe 1]
-    E --> C2[Canal Groupe 2]
-    G --> O["Onglets : Publications · Fichiers · Notes · applis"]
+    E(["Équipe<br/>propriétaires + membres"]) --> G([Canal Général])
+    E --> C1([Canal Groupe 1])
+    E --> C2([Canal Groupe 2])
+    G --> O(["Onglets : Publications · Fichiers · Notes · applis"])
 ```
 
 ### Les limites à retenir

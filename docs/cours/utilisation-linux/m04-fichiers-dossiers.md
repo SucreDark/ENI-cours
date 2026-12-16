@@ -49,14 +49,14 @@ tags:
 
 ```mermaid
 flowchart TD
-    R["/"] --> home["/home"] --> u["/home/user"]
-    R --> root["/root"]
-    R --> etc["/etc"]
-    R --> var["/var"] --> log["/var/log"]
-    R --> bin["/bin"]
-    R --> sbin["/sbin"]
-    R --> tmp["/tmp"]
-    R --> dev["/dev"]
+    R(["/"]) --> home(["/home"]) --> u(["/home/user"])
+    R --> root(["/root"])
+    R --> etc(["/etc"])
+    R --> var(["/var"]) --> log(["/var/log"])
+    R --> bin(["/bin"])
+    R --> sbin(["/sbin"])
+    R --> tmp(["/tmp"])
+    R --> dev(["/dev"])
 ```
 
 ## 3. Manipuler des dossiers
@@ -230,7 +230,7 @@ Exemple : `ls !(*.txt)` → tout ce qui finit par `.txt` ne sera pas dans le ré
 
 ```mermaid
 flowchart TD
-    H["$HOME"] --> bin
+    H(["$HOME"]) --> bin
     H --> Tp
     Tp --> Bourne
     Tp --> KornShell

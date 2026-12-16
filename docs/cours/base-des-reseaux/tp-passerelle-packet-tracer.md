@@ -25,12 +25,12 @@ Quand un PC veut joindre une IP :
 ```mermaid
 flowchart LR
     subgraph LAN1 [Réseau 192.168.1.0/24]
-        PC1[PC1<br/>192.168.1.10<br/>GW 192.168.1.1]
+        PC1([PC1<br/>192.168.1.10<br/>GW 192.168.1.1])
     end
     subgraph LAN2 [Réseau 192.168.2.0/24]
-        PC2[PC2<br/>192.168.2.10<br/>GW 192.168.2.1]
+        PC2([PC2<br/>192.168.2.10<br/>GW 192.168.2.1])
     end
-    PC1 --- R1[R1<br/>G0/0 : 192.168.1.1<br/>G0/1 : 192.168.2.1]
+    PC1 --- R1([R1<br/>G0/0 : 192.168.1.1<br/>G0/1 : 192.168.2.1])
     R1 --- PC2
 ```
 

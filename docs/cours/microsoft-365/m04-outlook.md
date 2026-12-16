@@ -15,9 +15,9 @@ Comme une lettre : facteur → bureau de poste → centre de tri de Nantes → c
 
 ```mermaid
 flowchart LR
-    JP["Client de Jean-Pierre<br/>(Outlook, Thunderbird…)"] -->|Soumission SMTP| S1[Serveur de messagerie<br/>de Jean-Pierre]
-    S1 -->|"SMTP (Internet)"| S2[Serveur de messagerie<br/>de Micheline]
-    S2 -->|"POP, IMAP, MAPI,<br/>HTTPS, ActiveSync"| M[Client de Micheline]
+    JP(["Client de Jean-Pierre<br/>(Outlook, Thunderbird…)"]) -->|Soumission SMTP| S1([Serveur de messagerie<br/>de Jean-Pierre])
+    S1 -->|"SMTP (Internet)"| S2([Serveur de messagerie<br/>de Micheline])
+    S2 -->|"POP, IMAP, MAPI,<br/>HTTPS, ActiveSync"| M([Client de Micheline])
 ```
 
 1. Jean-Pierre écrit son mail dans son logiciel

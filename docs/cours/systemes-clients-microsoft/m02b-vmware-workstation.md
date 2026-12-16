@@ -19,10 +19,10 @@ tags:
 
 ```mermaid
 flowchart TB
-    VM1[VM 1] --- H[Hyperviseur]
-    VM2[VM 2] --- H
-    VM3[VM 3] --- H
-    H --- HOTE["Hôte<br/>CPU · RAM · Disque · Réseau"]
+    VM1([VM 1]) --- H([Hyperviseur])
+    VM2([VM 2]) --- H
+    VM3([VM 3]) --- H
+    H --- HOTE(["Hôte<br/>CPU · RAM · Disque · Réseau"])
 ```
 
 Une VM a les mêmes besoins qu'un PC : **processeur, RAM, disque, carte réseau** (+ lecteur DVD / stockage externe, carte graphique / son, firmware).

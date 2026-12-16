@@ -15,7 +15,7 @@ Un **système d'exploitation** (Operating System, OS) est un logiciel qui pilote
 
 ```mermaid
 flowchart TB
-    U[Utilisateur] --> L[Logiciel] --> OS[Système d'exploitation] --> M["Ressources matérielles<br/>CPU, RAM, Stockage, Réseau"]
+    U([Utilisateur]) --> L([Logiciel]) --> OS([Système d'exploitation]) --> M(["Ressources matérielles<br/>CPU, RAM, Stockage, Réseau"])
 ```
 
 **Fonctions principales :**

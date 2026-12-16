@@ -59,10 +59,10 @@ Chemin : **Configuration → Composants**
 
 ```mermaid
 flowchart TB
-    A["Catégorie<br/>Bureautique"] --> B["Logiciel<br/>Office + éditeur"]
-    B --> C["Version<br/>365 ProPlus + OS"]
-    C --> D["Licence<br/>Nombre, logiciel, éditeur"]
-    D --> E["Affectation à un ordinateur"]
+    A(["Catégorie<br/>Bureautique"]) --> B(["Logiciel<br/>Office + éditeur"])
+    B --> C(["Version<br/>365 ProPlus + OS"])
+    C --> D(["Licence<br/>Nombre, logiciel, éditeur"])
+    D --> E(["Affectation à un ordinateur"])
 ```
 
 ### Les connexions
@@ -83,7 +83,7 @@ Les **prises réseau** sont associées à un **lieu**.
 
 ```mermaid
 flowchart LR
-    A["🖥️ Ordinateur<br/>port 1"] --- B["🔌 Prise réseau<br/>p001-S331"] --- C["Switch<br/>eth01"]
+    A(["🖥️ Ordinateur<br/>port 1"]) --- B(["🔌 Prise réseau<br/>p001-S331"]) --- C(["Switch<br/>eth01"])
 ```
 
 ### Les autres équipements
@@ -154,9 +154,9 @@ Exemple de gabarit : **`<PC-DIR-####>`**
 
 ```mermaid
 flowchart TB
-    G["Gabarit<br/>&lt;PC-DIR-####&gt;"] --> P1["🖥️ PC-DIR-0001"]
-    G --> P2["🖥️ PC-DIR-0002"]
-    G --> P3["🖥️ PC-DIR-0003"]
+    G(["Gabarit<br/>&lt;PC-DIR-####&gt;"]) --> P1(["🖥️ PC-DIR-0001"])
+    G --> P2(["🖥️ PC-DIR-0002"])
+    G --> P3(["🖥️ PC-DIR-0003"])
     classDef orange fill:#ffb74d33,stroke:#ffb74d,stroke-width:2px
     classDef jaune fill:#fff17633,stroke:#fdd835,stroke-width:2px
     class G orange

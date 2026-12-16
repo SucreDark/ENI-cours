@@ -25,9 +25,9 @@ Chaque fois qu'une couche reçoit des données de la couche supérieure, elle le
 
 ```mermaid
 flowchart LR
-    A["SDU<br/>données à transmettre"] --> P(("+"))
-    B["PCI<br/>informations de contrôle"] --> P
-    P --> C["PDU<br/>bloc transmis à la couche inférieure"]
+    A(["SDU<br/>données à transmettre"]) --> P(("#43;"))
+    B(["PCI<br/>informations de contrôle"]) --> P
+    P --> C(["PDU<br/>bloc transmis à la couche inférieure"])
 ```
 
 À la réception, chaque couche retire ses informations : c'est la **désencapsulation**.
@@ -52,11 +52,11 @@ flowchart LR
 flowchart LR
     subgraph Envoi ["Envoi (PC → réseau)"]
     direction TB
-    E7[7 Application] --> E6[6 Présentation] --> E5[5 Session] --> E4[4 Transport] --> E3[3 Réseau] --> E2[2 Liaison] --> E1[1 Physique]
+    E7([7 Application]) --> E6([6 Présentation]) --> E5([5 Session]) --> E4([4 Transport]) --> E3([3 Réseau]) --> E2([2 Liaison]) --> E1([1 Physique])
     end
     subgraph Reception ["Réception (réseau → PC)"]
     direction TB
-    R1[1 Physique] --> R2[2 Liaison] --> R3[3 Réseau] --> R4[4 Transport] --> R5[5 Session] --> R6[6 Présentation] --> R7[7 Application]
+    R1([1 Physique]) --> R2([2 Liaison]) --> R3([3 Réseau]) --> R4([4 Transport]) --> R5([5 Session]) --> R6([6 Présentation]) --> R7([7 Application])
     end
     E1 -. signal .-> R1
 ```

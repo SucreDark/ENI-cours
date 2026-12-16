@@ -13,9 +13,9 @@ tags:
 
 ```mermaid
 flowchart LR
-    IN["Entrée standard<br/>stdin:0 (clavier)"] --> C[cmdlet]
-    C --> OUT["Sortie standard<br/>stdout:1 (écran)"]
-    C --> ERR["Sortie d'erreur<br/>stderr:2 (écran)"]
+    IN(["Entrée standard<br/>stdin:0 (clavier)"]) --> C([cmdlet])
+    C --> OUT(["Sortie standard<br/>stdout:1 (écran)"])
+    C --> ERR(["Sortie d'erreur<br/>stderr:2 (écran)"])
 ```
 
 | Syntaxe | Effet |

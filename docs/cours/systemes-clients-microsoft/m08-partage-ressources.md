@@ -25,7 +25,7 @@ tags:
 
 ```mermaid
 flowchart LR
-    C[Client] -->|"1. Droits du partage"| P{Partage}
+    C([Client]) -->|"1. Droits du partage"| P{Partage}
     P -->|"2. Droits NTFS"| F[(Dossier)]
 ```
 

@@ -89,10 +89,10 @@ Dans le fonctionnement présenté par le cours, les règles sont **lues à la cr
 
 ```mermaid
 flowchart TB
-    A["Saisie du ticket (gabarit)"] --> B["Envoi du ticket"]
-    B --> C["Règles métier<br/>Critères → Actions"]
-    C --> D["Modification du ticket"]
-    D --> E["Base de données"]
+    A(["Saisie du ticket (gabarit)"]) --> B(["Envoi du ticket"])
+    B --> C(["Règles métier<br/>Critères → Actions"])
+    C --> D(["Modification du ticket"])
+    D --> E(["Base de données"])
     classDef bleu fill:transparent,stroke:#b388ff,stroke-width:2px
     classDef rouge fill:#ef535033,stroke:#ef5350,stroke-width:2px
     class A,B,D,E bleu

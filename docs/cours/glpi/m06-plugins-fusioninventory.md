@@ -47,10 +47,10 @@ Clé d'enregistrement : `services.glpi-network.com/register`
 
 ```mermaid
 flowchart TB
-    W["🖥️ Windows<br/>Agent"] --> S
-    L["🖥️ Linux<br/>Agent"] --> S
-    M["🖥️ macOS / Android<br/>Agent"] -- "HTTP/XML" --> S
-    S["Serveur GLPI<br/>Plugin FusionInventory"] --> B[("Base de données")]
+    W(["🖥️ Windows<br/>Agent"]) --> S
+    L(["🖥️ Linux<br/>Agent"]) --> S
+    M(["🖥️ macOS / Android<br/>Agent"]) -- "HTTP/XML" --> S
+    S(["Serveur GLPI<br/>Plugin FusionInventory"]) --> B[("Base de données")]
     classDef agent fill:#f0629222,stroke:#f06292,stroke-width:2px
     classDef serveur fill:#ffb74d33,stroke:#ffb74d,stroke-width:2px
     classDef bdd fill:#fff17633,stroke:#fdd835,stroke-width:2px
