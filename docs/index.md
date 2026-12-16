@@ -15,7 +15,7 @@ hide:
 </div>
 
 !!! tip "Cette semaine : GLPI"
-    14/12 → 18/12/2026 · **Modules 1 et 2 terminés** sur 6 (prochaine étape : module 3)
+    14/12 → 18/12/2026 · **6 modules terminés** · en cours de réalisation des TP
     [:octicons-arrow-right-24: Ouvrir le cours](cours/glpi/index.md)
 
 ## Ma progression
