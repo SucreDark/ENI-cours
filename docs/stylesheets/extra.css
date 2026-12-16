@@ -150,3 +150,7 @@ body[data-md-color-scheme] {
 .pdca .check { border-bottom-right-radius:100%; background:#ffcc80; padding:18% 18% 0 0; }
 .pdca .centre { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:38%; aspect-ratio:1; border-radius:50%; background:var(--md-default-bg-color,#0d1117); border:2px solid #cfd8dc; display:flex; align-items:center; justify-content:center; text-align:center; font-size:.7rem; font-weight:700; line-height:1.25; color:var(--md-typeset-color,#eee); }
 .pdca .fleche { position:absolute; right:-14%; top:-10%; font-size:2.4rem; color:#cfd8dc; }
+
+/* Arborescence dessinée (ex. datacenter GLPI M3) */
+.md-typeset pre.arbre { background:transparent; border:none; font-size:.95em; line-height:1.9; padding:.4em 0; color:var(--md-default-fg-color--light); }
+.md-typeset .surl-bleu { background:#64b5f633; color:var(--md-default-fg-color); padding:.1em .35em; border-radius:.2em; }

@@ -69,9 +69,14 @@ Exemple : **table clients**
 | `WHERE` | Définir une condition |
 
 ```sql
-SELECT * FROM clients;                                -- afficher toutes les données
-SELECT Nom, Ville FROM clients;                       -- uniquement les noms et villes
-SELECT Prénom, Nom FROM clients WHERE Ville='Caen';   -- les clients habitant à Caen
+SELECT * FROM clients;
+-- Afficher toutes les données
+
+SELECT Nom, Ville FROM clients;
+-- Affiche uniquement les noms et villes
+
+SELECT Prénom, Nom FROM clients WHERE Ville='Caen';
+-- Afficher les clients habitant à Caen
 ```
 
 ### Opérateurs de comparaison
@@ -120,14 +125,14 @@ WHERE Age IS NULL;
 | `AS` | Renommer une colonne à l'affichage |
 
 ```sql
--- Trier par âge puis par nom
 SELECT Prénom FROM clients ORDER BY Age, Nom;
+-- Trier par âge puis par nom
 
--- Afficher deux résultats en ignorant le premier
 SELECT Prénom FROM clients ORDER BY Age LIMIT 2 OFFSET 1;
+-- Afficher deux résultats en ignorant le premier
 
--- Utilisation d'un alias
 SELECT Prénom AS Firstname FROM clients;
+-- Utilisation d'un alias
 ```
 
 ## 6. Fonctions d'agrégation
@@ -156,22 +161,40 @@ SELECT AVG(Age) FROM clients;
 
 Une clé primaire est **unique** et ne peut **pas être NULL**.
 
-**Table client**
-
-| <span class="nuage orange">ID (PK)</span> | Prénom |
-|---|---|
-| 1 | Fred |
-| <span class="nuage orange">4</span> | Yann |
-
-**Relation PK → FK** : l'`ID` 4 de la table client se retrouve dans la colonne `ID_client` de la table achat.
-
-**Table achat**
-
-| ID (PK) | Nom | <span class="nuage orange">ID_client (FK)</span> |
-|---|---|---|
-| 1 | Overwatch | <span class="nuage orange">4</span> |
-| 2 | Minecraft | 1 |
-| 3 | Mario Kart | <span class="nuage orange">4</span> |
+<div style="text-align:center" markdown="0">
+<svg viewBox="0 0 520 368" width="520" style="max-width:100%" role="img" aria-label="Relation PK vers FK entre la table client et la table achat" font-size="15" fill="currentColor">
+<rect x="8" y="8" width="504" height="352" rx="22" fill="none" stroke="#b388ff" stroke-width="2"/>
+<text x="30" y="42" font-weight="bold">Table client</text>
+<rect x="26" y="56" width="70" height="22" rx="3" fill="#ffb74d" fill-opacity=".5"/>
+<text x="30" y="72">ID (PK)</text>
+<text x="230" y="72">Prénom</text>
+<text x="30" y="100">1</text>
+<text x="230" y="100">Fred</text>
+<rect x="26" y="112" width="20" height="22" rx="3" fill="#ffb74d" fill-opacity=".5"/>
+<text x="30" y="128">4</text>
+<text x="230" y="128">Yann</text>
+<path d="M40 136 V160 H395 V200" fill="none" stroke="#ffb74d" stroke-width="5"/>
+<path d="M387 198 L395 212 L403 198 Z" fill="#ffb74d"/>
+<rect x="146" y="172" width="150" height="22" rx="3" fill="#ffb74d" fill-opacity=".5"/>
+<text x="150" y="188">Relation PK → FK</text>
+<text x="30" y="236" font-weight="bold">Table achat</text>
+<text x="30" y="266">ID (PK)</text>
+<text x="150" y="266">Nom</text>
+<rect x="336" y="250" width="130" height="22" rx="3" fill="#ffb74d" fill-opacity=".5"/>
+<text x="340" y="266">ID_client (FK)</text>
+<text x="30" y="294">1</text>
+<text x="150" y="294">Overwatch</text>
+<rect x="386" y="278" width="20" height="22" rx="3" fill="#ffb74d" fill-opacity=".5"/>
+<text x="390" y="294">4</text>
+<text x="30" y="322">2</text>
+<text x="150" y="322">Minecraft</text>
+<text x="390" y="322">1</text>
+<text x="30" y="350">3</text>
+<text x="150" y="350">Mario Kart</text>
+<rect x="386" y="334" width="20" height="22" rx="3" fill="#ffb74d" fill-opacity=".5"/>
+<text x="390" y="350">4</text>
+</svg>
+</div>
 
 ## 8. Les jointures
 

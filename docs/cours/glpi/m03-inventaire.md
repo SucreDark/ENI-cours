@@ -119,18 +119,14 @@ flowchart TB
 
 **Représentation physique** de l'infrastructure informatique.
 
-```mermaid
-flowchart LR
-    DC["Datacenter"] --> S1["Salle serveur 1"]
-    DC --> S2["Salle serveur 2"]
-    S1 --> B1["Baie (ex : 42U)"]
-    S1 --> B2["Baie 2"]
-    B1 --> E1["Serveurs"]
-    B1 --> E2["Switchs"]
-    B1 --> E3["Équipements électriques"]
-    classDef bleu fill:#64b5f622,stroke:#64b5f6,stroke-width:2px
-    class DC,S1,S2,B1,B2,E1,E2,E3 bleu
-```
+<pre class="arbre" markdown="0"><span class="surl-bleu">Datacenter</span>
+├── <span class="surl-bleu">Salle serveur 1</span>
+│   ├── <span class="surl-bleu">Baie (ex : 42U)</span>
+│   │   ├── <span class="surl-bleu">Serveurs</span>
+│   │   ├── <span class="surl-bleu">Switchs</span>
+│   │   └── <span class="surl-bleu">Équipements électriques</span>
+│   └── <span class="surl-bleu">Baie 2</span>
+└── <span class="surl-bleu">Salle serveur 2</span></pre>
 
 ## 6. Les réservations
 
