@@ -161,9 +161,9 @@ SELECT AVG(Age) FROM clients;
 
 Une clé primaire est **unique** et ne peut **pas être NULL**.
 
-<div style="text-align:center" markdown="0">
-<svg viewBox="0 0 520 368" width="520" style="max-width:100%" role="img" aria-label="Relation PK vers FK entre la table client et la table achat" font-size="15" fill="currentColor">
-<rect x="8" y="8" width="504" height="352" rx="22" fill="none" stroke="#b388ff" stroke-width="2"/>
+<div markdown="0">
+<svg viewBox="0 0 492 368" width="492" style="max-width:100%" role="img" aria-label="Relation PK vers FK entre la table client et la table achat" font-size="15" fill="currentColor">
+<rect x="6" y="6" width="480" height="356" rx="22" fill="none" stroke="#b388ff" stroke-width="2"/>
 <text x="30" y="42" font-weight="bold">Table client</text>
 <rect x="26" y="56" width="70" height="22" rx="3" fill="#ffb74d" fill-opacity=".5"/>
 <text x="30" y="72">ID (PK)</text>
