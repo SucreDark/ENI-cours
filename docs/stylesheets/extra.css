@@ -154,3 +154,9 @@ body[data-md-color-scheme] {
 /* Arborescence dessinée (ex. datacenter GLPI M3) */
 .md-typeset pre.arbre { background:transparent; border:none; font-size:.95em; line-height:1.9; padding:.4em 0; color:var(--md-default-fg-color--light); }
 .md-typeset .surl-bleu { background:#64b5f633; color:var(--md-default-fg-color); padding:.1em .35em; border-radius:.2em; }
+
+/* Schémas mermaid : contour violet, fond transparent (demandé le 16/12) */
+:root, [data-md-color-scheme], [data-md-color-accent] {
+  --md-mermaid-node-bg-color: transparent;
+  --md-mermaid-node-fg-color: #b388ff;
+}

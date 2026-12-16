@@ -93,7 +93,7 @@ flowchart TB
     B --> C["Règles métier<br/>Critères → Actions"]
     C --> D["Modification du ticket"]
     D --> E["Base de données"]
-    classDef bleu fill:#64b5f622,stroke:#64b5f6,stroke-width:2px
+    classDef bleu fill:transparent,stroke:#b388ff,stroke-width:2px
     classDef rouge fill:#ef535033,stroke:#ef5350,stroke-width:2px
     class A,B,D,E bleu
     class C rouge
