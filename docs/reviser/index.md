@@ -9,6 +9,10 @@ Tous les outils pour réviser **avec le contenu des cours** (rien d'autre). Ta p
 
 <div class="grid cards" markdown>
 
+-   :material-clipboard-check-outline:{ .lg } **[EPCF : GLPI et ITIL 4](epcf-glpi-itil.md)**
+
+    30 questions progressives, mode révision ou examen, et 3 cas pratiques.
+
 -   :material-help-circle-outline:{ .lg } **[Quiz](quiz.md)**
 
     Questions au hasard (tous les cours ou un seul), chrono, score et liste « à revoir ».
